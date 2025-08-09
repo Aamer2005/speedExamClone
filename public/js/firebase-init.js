@@ -1,11 +1,17 @@
+import { initializeApp } from "firebase/app";
+import { getAuth } from "firebase/auth";
+import { getFirestore } from "firebase/firestore";
+import firebaseConfig from "./firebase-config";
+
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_AUTH_DOMAIN",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_STORAGE_BUCKET",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID"
+   apiKey: "AIzaSyBuHPxaKVot658_q6YDWmHaNBKvxBkiSBc",
+  authDomain: "speedexamclone.firebaseapp.com",
+  projectId: "speedexamclone",
+  storageBucket: "speedexamclone.firebasestorage.app",
+  messagingSenderId: "419441786113",
+  appId: "1:419441786113:web:5b39b697a535893c1def00",
+  measurementId: "G-980EX15S20"
 };
 
 // Initialize Firebase
